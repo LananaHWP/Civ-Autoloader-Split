@@ -1,5 +1,12 @@
 # Civ-Autoloader
 
+> **This fork changes the Switch 1 NRO.** `Civ-Autoloader-S1.nro` is rebuilt as
+> `CivSwitchFS-Split-S1.nro` and installs the
+> [CivSwitchFS-Kaihen-Split](https://github.com/LananaHWP/CivSwitchFS-Kaihen-Split)
+> save instead of the upstream autoloader save. The ESP32, Linux and Switch 2
+> entries remain the upstream autoloader. See
+> [`packages/installer/switch1/README.md`](packages/installer/switch1/README.md).
+
 [English](README.md) | [简体中文](README.zh-CN.md) | [Developer guide](readme_dev.md)
 
 ![Civ-Autoloader stage two finished](docs/images/stage-two-finished.jpg)

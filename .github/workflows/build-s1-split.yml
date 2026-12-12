@@ -1,0 +1,34 @@
+name: build-s1-split
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "packages/installer/switch1/**"
+      - ".github/workflows/build-s1-split.yml"
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build CivSwitchFS split S1 NRO
+        run: |
+          docker run --rm \
+            -v "${{ github.workspace }}:/src" \
+            -w /src/packages/installer/switch1 \
+            devkitpro/devkita64:latest \
+            make clean all
+
+      - name: Show output
+        run: ls -l packages/installer/switch1/CivSwitchFS-Split-S1.nro
+
+      - name: Upload NRO
+        uses: actions/upload-artifact@v4
+        with:
+          name: CivSwitchFS-Split-S1
+          path: packages/installer/switch1/CivSwitchFS-Split-S1.nro
+          if-no-files-found: error

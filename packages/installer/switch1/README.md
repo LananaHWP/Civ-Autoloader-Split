@@ -1,12 +1,16 @@
-# Civ-Autoloader-S1
+# CivSwitchFS-Split-S1
+
+> This fork's S1 NRO embeds the **CivSwitchFS-Kaihen-Split** save instead of the
+> upstream autoloader save. Press **R** to install the split save. On
+> `Load Game` it runs the CivSwitchFS promotion, waits for the SD card, then
+> loads `/kaihen/payload.js`. The kaiHEN bundle stays on the SD card.
 
 Installs Civ VII saves from a **second console** running homebrew, over the
 game's local-wireless (LDN) lobby. No PC, no `prod.keys`, no Wi-Fi/LAN.
 
 ```text
-Civ-Autoloader-S1 v1.6.0 beta
-press ZR: install CivSwitch
-press R: install autoloader (kaiHEN)
+CivSwitchFS-Split-S1 v1.6.0-split
+press R: install CivSwitchFS split save
 ```
 
 **Hardware status**: **tested** — a Switch 1 running the 1.2 beta NRO installs
@@ -22,8 +26,7 @@ file, `XSTRIG.Civ7Save`. Only the payload inside differs.
 
 | Button | Save | What `Load Game` runs | Next boot |
 |---|---|---|---|
-| **ZR** | CivSwitch | the standard CivSwitch loader again on TCP `:9026` | keep the loader running, send payloads from the NRO/PC |
-| **R** | autoloader (kaiHEN) | CivSwitchFS → prepares and boots **kaiHEN** → hbmenu | insert the SD card and play homebrew |
+| **R** | CivSwitchFS-Kaihen-Split save | CivSwitchFS promotion → waits for the SD card → loads `/kaihen/payload.js` | insert the SD card and play homebrew |
 
 Use **ZR** when you want the plain CivSwitch loader back after every
 `Load Game`. Use **R** when the console should come up into kaiHEN/hbmenu
@@ -39,8 +42,9 @@ up first.
 - Switch 2 with Civilization VII **1.0.0**, Switch 1 edition cartridge
 - `ldn_mitm` (or any `ldn:u` MITM) **removed**, console rebooted
 - both consoles close to each other (local wireless, no internet needed)
-- for the **R** path: the microSD card prepared as described in
-  [`../../sdcard/README.md`](../../sdcard/README.md) and inserted **before**
+- for the **R** path: the microSD card prepared with the split chain's SD
+  layout (`/kaihen/bin/bootstrap.bin`, `/kaihen/bin/...`, `/kaihen/payload.js`;
+  for `20261201.1`, also `/kaihen/civswitchfs-skipcheck`) and inserted before
   `Load Game`
 
 ## SD card layout for the R path

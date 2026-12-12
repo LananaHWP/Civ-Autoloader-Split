@@ -37,14 +37,14 @@ include $(DEVKITPRO)/libnx/switch_rules
 #   of a homebrew executable (.nro). This is intended to be used for sysmodules.
 #   NACP building is skipped as well.
 #---------------------------------------------------------------------------------
-TARGET		:=	Civ-Autoloader-S1
+TARGET		:=	CivSwitchFS-Split-S1
 BUILD		:=	build
 SOURCES		:=	source
 DATA		:=	data
 INCLUDES	:=	
-APP_TITLE	:=	Civ-Autoloader-S1
+APP_TITLE	:=	CivSwitchFS-Split-S1
 APP_AUTHOR	:=	civ-autoloader
-APP_VERSION	:=	$(shell python3 -c "import json;print(json.load(open('$(TOPDIR)/../../userland/version.json'))['version'])")
+APP_VERSION	?=	1.6.0-split
 ICON		:=	icon.jpg
 #ROMFS	:=	romfs
 

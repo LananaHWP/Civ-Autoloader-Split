@@ -237,7 +237,7 @@ static void run_install(void) {
     install_tested = false;
     if (!loader_sent) return;
 
-    show_install_progress("Installing autoloader (kaiHEN) save", 0, 0);
+    show_install_progress("Installing CivSwitchFS split save", 0, 0);
     install_result = installer_run_over_ldn(host, show_install_progress);
     install_tested = true;
     // The save is on the card once the console answers I:OK: no retry is
@@ -273,9 +273,9 @@ static void request_install(void) {
 static void draw(void) {
     consoleClear();
     printf("%s v%s\n", APP_TITLE, APP_VERSION);
-    printf("press R: install autoloader (kaiHEN)\n\n");
+    printf("press R: install CivSwitchFS split save\n\n");
     if (pending_action != Pending_None)
-        printf("Waiting: R autoloader - scan and press A when one lobby shows.\n\n");
+        printf("Waiting: R split save - scan and press A when one lobby shows.\n\n");
     printf("%s: 0x%08X\n", last_operation, last_result);
     printf("Found %d LDN network(s)\n\n", network_count);
     if (network_count > 0) {
@@ -329,7 +329,7 @@ static void draw(void) {
     }
     printf("\n");
     printf("X scan  A join  Up/Down select\n");
-    printf("R install autoloader (kaiHEN)\n");
+    printf("R install CivSwitchFS split save\n");
     printf("This replaces the Civ7 single-player saves.\n");
     printf("B leave  + exit\n");
     consoleUpdate(NULL);

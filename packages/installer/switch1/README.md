@@ -1,9 +1,12 @@
 # CivSwitchFS-Split-S1
 
-> This fork's S1 NRO embeds the **CivSwitchFS-Kaihen-Split** save instead of the
-> upstream autoloader save. Press **R** to install the split save. On
-> `Load Game` it runs the CivSwitchFS promotion, waits for the SD card, then
-> loads `/kaihen/payload.js`. The kaiHEN bundle stays on the SD card.
+> This fork's S1 NRO embeds a **CivSwitchFS-Kaihen-Split** save instead of the
+> upstream autoloader save. This `slop` branch embeds the slop-core build
+> (10 attempts, the older reference timing) for consoles where the main
+> branch's deterministic safe-shot plan misses. Press **R** to install the
+> split save. On `Load Game` it runs the CivSwitchFS promotion, waits for the
+> SD card, then loads `/kaihen/payload.js`. The kaiHEN bundle stays on the SD
+> card.
 
 Installs Civ VII saves from a **second console** running homebrew, over the
 game's local-wireless (LDN) lobby. No PC, no `prod.keys`, no Wi-Fi/LAN.

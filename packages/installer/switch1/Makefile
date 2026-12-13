@@ -37,14 +37,14 @@ include $(DEVKITPRO)/libnx/switch_rules
 #   of a homebrew executable (.nro). This is intended to be used for sysmodules.
 #   NACP building is skipped as well.
 #---------------------------------------------------------------------------------
-TARGET		:=	CivSwitchFS-Split-S1
+TARGET		:=	CivSwitchFS-Split-S1-Slop
 BUILD		:=	build
 SOURCES		:=	source
 DATA		:=	data
 INCLUDES	:=	
-APP_TITLE	:=	CivSwitchFS-Split-S1
+APP_TITLE	:=	CivSwitchFS-Split-S1-Slop
 APP_AUTHOR	:=	civ-autoloader
-APP_VERSION	?=	1.6.0-split
+APP_VERSION	?=	1.6.0-split-slop
 ICON		:=	icon.jpg
 #ROMFS	:=	romfs
 

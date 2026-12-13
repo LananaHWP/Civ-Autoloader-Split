@@ -24,11 +24,11 @@ jobs:
             make clean all
 
       - name: Show output
-        run: ls -l packages/installer/switch1/CivSwitchFS-Split-S1.nro
+        run: ls -l packages/installer/switch1/CivSwitchFS-Split-S1-Slop.nro
 
       - name: Upload NRO
         uses: actions/upload-artifact@v4
         with:
-          name: CivSwitchFS-Split-S1
-          path: packages/installer/switch1/CivSwitchFS-Split-S1.nro
+          name: CivSwitchFS-Split-S1-Slop
+          path: packages/installer/switch1/CivSwitchFS-Split-S1-Slop.nro
           if-no-files-found: error
